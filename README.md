@@ -70,11 +70,11 @@ python tutorial/step3_solve_ik.py              # → data/heart_joints.npy + tar
 
 # 2) terminal A — launch RViz with the SO-101 URDF (no conda)
 source /opt/ros/humble/setup.bash
-ros2 launch so101_tutorial_heart/launch/display.launch.py
+ros2 launch launch/display.launch.py
 
 # 3) terminal B — drive the heart (no conda)
 source /opt/ros/humble/setup.bash
-python3 so101_tutorial_heart/tutorial/step5_ros2_heart_publisher.py --loop
+python3 tutorial/step5_ros2_heart_publisher.py --loop
 ```
 
 What you see in RViz:
